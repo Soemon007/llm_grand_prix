@@ -13,6 +13,7 @@ Controls
 Finish 5 laps. Your lap times are saved to my_laps.csv after every lap.
 """
 import csv
+import os
 
 import numpy as np
 import pygame
@@ -21,7 +22,7 @@ import track as T
 
 LAPS = 5
 RESET_PENALTY = 2.0          # seconds added when you press SPACE
-OUTPUT = "my_laps.csv"
+OUTPUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "my_laps.csv")  # saved next to this file
 
 VIEW_X0 = 440                # the track lives in x = 440..1400 of the world
 HUD_H = 64                   # height of the info bar at the top
@@ -227,7 +228,7 @@ class Renderer:
             self.screen.blit(box, box.get_rect(center=mid))
             self.text("CHEQUERED FLAG!", (mid[0], mid[1] - 55), self.font_big, GOLD, center=True)
             self.text(f"Best lap: {fmt(min(game.laps))}", (mid[0], mid[1] - 10), self.font_big, center=True)
-            self.text(f"Saved {LAPS} laps to {OUTPUT}", (mid[0], mid[1] + 30), colour=MUTED, center=True)
+            self.text(f"Saved {LAPS} laps to my_laps.csv", (mid[0], mid[1] + 30), colour=MUTED, center=True)
             self.text("R = race again     ESC = quit", (mid[0], mid[1] + 62), colour=MUTED, center=True)
 
 
@@ -265,7 +266,9 @@ def main():
 
     pygame.quit()
     if game.laps:
-        print(f"{len(game.laps)} lap(s) saved to {OUTPUT}. Best lap: {fmt(min(game.laps))}")
+        print(f"{len(game.laps)} lap(s) saved to {OUTPUT}")
+        print(f"Best lap: {fmt(min(game.laps))}")
+        print("Next: python plot_laps.py")
 
 
 if __name__ == "__main__":
