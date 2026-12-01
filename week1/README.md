@@ -1,12 +1,12 @@
 # Week 1: Warm-up Lap
 
-This week you drive the car yourself. Your best lap becomes the benchmark your AI has to beat by Week 5.
+This week you drive the car yourself, where you will get a feel of the physics engine, and what your RL agent will have to learn.
 
 Haven't done the setup yet? Do the [setup in the main README](../README.md#setup) first.
 
 ## Step 1. Go into the week1 folder
 
-Open a terminal in the project folder (see [Step 3 of the setup](../README.md#step-3-open-a-terminal-in-the-project-folder)), then type:
+Open a terminal in the project folder (see [Step 2 of the setup](../README.md#step-3-open-a-terminal-in-the-project-folder)), then type:
 
 ```bash
 cd week1
@@ -33,7 +33,7 @@ A window opens with the track. Wait for the red lights to go out, then go.
 | ↑ | Accelerate |
 | ↓ | Brake |
 | ← → | Steer |
-| SPACE | Put the car back on the track (+2 s penalty) |
+| SPACE | Re-aligns the car (+2 s penalty) |
 | R | Restart |
 | ESC | Quit |
 
@@ -60,7 +60,7 @@ Mac:
 python3 plot_laps.py
 ```
 
-A chart opens with one point per lap. The dashed line is your best lap. Write that number down. It's your benchmark for the rest of the course.
+A chart opens with one point per lap, with the dashed line being your best lap.
 
 ## Files
 
