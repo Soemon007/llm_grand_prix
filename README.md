@@ -7,6 +7,7 @@ The project runs week by week, and each week gets its own folder.
 | Week | Folder | What you do |
 | --- | --- | --- |
 | 1 | [`week1`](week1) | Drive the race car yourself and set your benchmark lap |
+| 2 | [`week2`](week2) | Learn the RL basics and write value iteration on a tiny race track |
 
 You only do the setup below once. It takes about 10 minutes.
 
