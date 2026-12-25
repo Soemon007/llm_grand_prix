@@ -7,6 +7,8 @@ venv/
 
 # your own results
 my_laps.csv
+week3/q_table.pkl
+week3/dqn_model.pt
 
 # OS / editor
 .DS_Store
