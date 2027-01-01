@@ -9,6 +9,8 @@ venv/
 my_laps.csv
 week3/q_table.pkl
 week3/dqn_model.pt
+week4/dqn_model.pt
+week4/runs/
 
 # OS / editor
 .DS_Store

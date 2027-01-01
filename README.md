@@ -9,6 +9,7 @@ The project runs week by week, and each week gets its own folder.
 | 1 | [`week1`](week1) | Drive the race car yourself and set your benchmark lap |
 | 2 | [`week2`](week2) | Learn the RL basics and write value iteration on a tiny race track |
 | 3 | [`week3`](week3) | Write Q-learning and DQN, and train a car that drives itself |
+| 4 | [`week4`](week4) | Debug and tune your DQN car, and race it against the Bronze and Silver bots |
 
 You only do the setup below once. It takes about 10 minutes.
 
